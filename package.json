@@ -1,0 +1,10 @@
+{
+  "name": "tls-handshake-simulation",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Імітація TLS/SSL рукостискання та захищеного каналу на Node.js",
+  "scripts": {
+    "server": "node server.js",
+    "client": "node client.js"
+  }
+}
